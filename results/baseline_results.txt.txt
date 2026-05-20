@@ -1,0 +1,53 @@
+PersonaSense Baseline Results
+---------------------------------
+
+Model:
+Logistic Regression
+
+Features:
+TF-IDF (10,000 features)
++ Stylometric Features
+
+Dataset:
+Essay Personality Dataset
+
+Train-Test Split:
+80 / 20
+
+Evaluation Results:
+
+EXT
+Accuracy: 0.5850
+F1-score: 0.6211
+
+NEU
+Accuracy: 0.5749
+F1-score: 0.5714
+
+AGR
+Accuracy: 0.5385
+F1-score: 0.6055
+
+CON
+Accuracy: 0.5891
+F1-score: 0.5996
+
+OPN
+Accuracy: 0.5850
+F1-score: 0.6139
+
+Overall Micro F1-score:
+0.6029
+
+Notes:
+Baseline hybrid feature model using TF-IDF and stylometric features.
+
+LIWC Experiment
+---------------------
+Features:
+TF-IDF + Stylometric + LIWC
+
+Micro F1: 0.59
+
+Observation:
+Adding LIWC psycholinguistic features slightly decreased performance compared to the baseline.

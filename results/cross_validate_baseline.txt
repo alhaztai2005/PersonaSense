@@ -1,0 +1,9 @@
+Cross Validation (5-Fold)
+
+Fold 1 Micro F1: 0.6189 
+Fold 2 Micro F1: 0.5930
+Fold 3 Micro F1: 0.6044
+Fold 4 Micro F1: 0.6108
+Fold 5 Micro F1: 0.5929
+
+Average Micro F1: 0.6041
