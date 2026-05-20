@@ -292,5 +292,13 @@ PersonaSense demonstrates that:
 
 ---
 
-https://it.wikipedia.org/wiki/Personality_computing
-https://it.wikipedia.org/wiki/Personality_computing
+## Project Screenshots
+
+### Home Page
+![Home Page](assets/streamlit[home].png)
+
+### Prediction Result
+![Prediction](assets/example-1.png)
+
+### Prediction Result
+![Architecture](assets/example-2.png)

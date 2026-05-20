@@ -5,4 +5,5 @@ __pycache__/
 .ipynb_checkpoints/
 # Large files
 resources/embeddings/
-*.pkl
+models/*.pkl
+*.pdf
